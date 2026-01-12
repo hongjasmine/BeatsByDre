@@ -14,3 +14,7 @@ Delivered a comprehensive insights report highlighting actionable recommendation
     
 Synthesized findings into a strategic presentation for stakeholders, translating data insights into clear product opportunities and 
     go-to-market strategies 
+
+## Final Deliverable
+https://docs.google.com/presentation/d/1J0yodxRCZTopVbMrKBWrpP3A26L8b-cbdjwTrNPOiYg/edit?usp=sharing
+
