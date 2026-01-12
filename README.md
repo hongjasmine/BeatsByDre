@@ -1,6 +1,6 @@
 # BeatsByDre
 
-Beats By Dre Data Analytics EXTERN| Python, Pandas,NLTK,PLOTLY,Seaborn,Gemini AI 
+* Beats By Dre Data Analytics EXTERN| Python, Pandas,NLTK,PLOTLY,Seaborn,Gemini AI 
 December 2024 - March 2025
 
 Conducted qualitative and quantitative research to analyze 10,000+ Gen Z consumer insights on audio device trends, behaviors,
